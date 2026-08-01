@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>LibrariaFB - Painel</title>
+
+    <link rel="stylesheet" href="css/estilo.css">
+</head>
+
+<body>
+
+    <header class="cabecalho">
+
+        <div>
+            <h1>LibrariaFB</h1>
+            <p>Painel de gerenciamento</p>
+        </div>
+
+        <a href="index.html" class="botao-sair">
+            Sair
+        </a>
+
+    </header>
+
+    <nav class="menu-principal">
+
+        <a href="dashboard.html" class="ativo">
+            Início
+        </a>
+
+        <a href="itens.html">
+            Itens
+        </a>
+
+        <a href="emprestimos.html">
+            Empréstimos
+        </a>
+
+        <a href="reservas.html">
+            Reservas
+        </a>
+
+    </nav>
+
+    <main class="conteudo-principal">
+
+        <section class="boas-vindas">
+
+            <h2>Bem-vindo ao LibrariaFB</h2>
+
+            <p>
+                Utilize o menu para acessar as funcionalidades
+                do sistema.
+            </p>
+
+        </section>
+
+        <section class="cards-dashboard">
+
+            <article class="card-resumo">
+
+                <h3>Itens cadastrados</h3>
+
+                <p class="numero-destaque" id="totalItens">
+                    0
+                </p>
+
+                <a href="itens.html">
+                    Gerenciar itens
+                </a>
+
+            </article>
+
+            <article class="card-resumo">
+
+                <h3>Empréstimos ativos</h3>
+
+                <p class="numero-destaque" id="totalEmprestimos">
+                    0
+                </p>
+
+                <a href="emprestimos.html">
+                    Gerenciar empréstimos
+                </a>
+
+            </article>
+
+            <article class="card-resumo">
+
+                <h3>Reservas ativas</h3>
+
+                <p class="numero-destaque" id="totalReservas">
+                    0
+                </p>
+
+                <a href="reservas.html">
+                    Gerenciar reservas
+                </a>
+
+            </article>
+
+        </section>
+
+    </main>
+
+    <script src="js/dashboard.js"></script>
+
+</body>
+</html>

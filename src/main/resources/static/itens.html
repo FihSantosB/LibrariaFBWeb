@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>LibrariaFB - Itens</title>
+
+    <link rel="stylesheet" href="css/estilo.css">
+</head>
+
+<body>
+
+    <header class="cabecalho">
+
+        <div>
+            <h1>LibrariaFB</h1>
+            <p>Gerenciamento de itens</p>
+        </div>
+
+        <a href="index.html" class="botao-sair">
+            Sair
+        </a>
+
+    </header>
+
+    <nav class="menu-principal">
+
+        <a href="dashboard.html">
+            Início
+        </a>
+
+        <a href="itens.html" class="ativo">
+            Itens
+        </a>
+
+        <a href="emprestimos.html">
+            Empréstimos
+        </a>
+
+        <a href="reservas.html">
+            Reservas
+        </a>
+
+    </nav>
+
+    <main class="conteudo-principal">
+
+        <section class="painel-formulario">
+
+            <h2>Cadastrar item</h2>
+
+            <form id="formItem">
+
+                <div class="grade-formulario">
+
+                    <div class="campo">
+                        <label for="titulo">
+                            Título
+                        </label>
+
+                        <input
+                            type="text"
+                            id="titulo"
+                            placeholder="Digite o título"
+                        >
+
+                        <small
+                            id="erroTitulo"
+                            class="mensagem-erro">
+                        </small>
+                    </div>
+
+                    <div class="campo">
+                        <label for="autor">
+                            Autor
+                        </label>
+
+                        <input
+                            type="text"
+                            id="autor"
+                            placeholder="Digite o autor"
+                        >
+
+                        <small
+                            id="erroAutor"
+                            class="mensagem-erro">
+                        </small>
+                    </div>
+
+                    <div class="campo">
+                        <label for="tipo">
+                            Tipo
+                        </label>
+
+                        <select id="tipo">
+                            <option value="">
+                                Selecione
+                            </option>
+
+                            <option value="LIVRO">
+                                Livro
+                            </option>
+
+                            <option value="REVISTA">
+                                Revista
+                            </option>
+
+                            <option value="HQ">
+                                HQ
+                            </option>
+                        </select>
+
+                        <small
+                            id="erroTipo"
+                            class="mensagem-erro">
+                        </small>
+                    </div>
+
+                    <div class="campo">
+                        <label for="quantidade">
+                            Quantidade
+                        </label>
+
+                        <input
+                            type="number"
+                            id="quantidade"
+                            min="0"
+                            placeholder="Digite a quantidade"
+                        >
+
+                        <small
+                            id="erroQuantidade"
+                            class="mensagem-erro">
+                        </small>
+                    </div>
+
+                </div>
+
+                <button
+                    type="submit"
+                    class="botao-principal botao-menor">
+
+                    Cadastrar item
+
+                </button>
+
+                <p
+                    id="mensagemItem"
+                    class="mensagem-geral">
+                </p>
+
+            </form>
+
+        </section>
+
+        <section class="painel-listagem">
+
+            <div class="cabecalho-listagem">
+
+                <h2>Itens cadastrados</h2>
+
+                <input
+                    type="search"
+                    id="buscaItem"
+                    placeholder="Buscar pelo título"
+                >
+
+            </div>
+
+            <div class="tabela-responsiva">
+
+                <table>
+
+                    <thead>
+                        <tr>
+                            <th>ID</th>
+                            <th>Título</th>
+                            <th>Autor</th>
+                            <th>Tipo</th>
+                            <th>Quantidade</th>
+                            <th>Ações</th>
+                        </tr>
+                    </thead>
+
+                    <tbody id="corpoTabelaItens">
+                    </tbody>
+
+                </table>
+
+            </div>
+
+            <p
+                id="mensagemListaVazia"
+                class="mensagem-lista-vazia">
+
+                Nenhum item cadastrado.
+
+            </p>
+
+        </section>
+
+    </main>
+
+    <script src="js/itens.js"></script>
+
+</body>
+</html>

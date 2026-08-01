@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>LibrariaFB - Empréstimos</title>
+
+    <link rel="stylesheet" href="css/estilo.css">
+</head>
+
+<body>
+
+    <header class="cabecalho">
+
+        <div>
+            <h1>LibrariaFB</h1>
+            <p>Gerenciamento de empréstimos</p>
+        </div>
+
+        <a href="index.html" class="botao-sair">
+            Sair
+        </a>
+
+    </header>
+
+    <nav class="menu-principal">
+
+        <a href="dashboard.html">
+            Início
+        </a>
+
+        <a href="itens.html">
+            Itens
+        </a>
+
+        <a href="emprestimos.html" class="ativo">
+            Empréstimos
+        </a>
+
+        <a href="reservas.html">
+            Reservas
+        </a>
+
+    </nav>
+
+    <main class="conteudo-principal">
+
+        <section class="painel-formulario">
+
+            <h2>Registrar empréstimo</h2>
+
+            <form id="formEmprestimo">
+
+                <div class="grade-formulario">
+
+                    <div class="campo">
+                        <label for="nomeUsuario">
+                            Nome do usuário
+                        </label>
+
+                        <input
+                            type="text"
+                            id="nomeUsuario"
+                            placeholder="Digite o nome do usuário"
+                        >
+
+                        <small
+                            id="erroNomeUsuario"
+                            class="mensagem-erro">
+                        </small>
+                    </div>
+
+                    <div class="campo">
+                        <label for="itemEmprestimo">
+                            Item
+                        </label>
+
+                        <select id="itemEmprestimo">
+
+                            <option value="">
+                                Selecione um item
+                            </option>
+
+                        </select>
+
+                        <small
+                            id="erroItemEmprestimo"
+                            class="mensagem-erro">
+                        </small>
+                    </div>
+
+                </div>
+
+                <button
+                    type="submit"
+                    class="botao-principal botao-menor">
+
+                    Registrar empréstimo
+
+                </button>
+
+                <p
+                    id="mensagemEmprestimo"
+                    class="mensagem-geral">
+                </p>
+
+            </form>
+
+        </section>
+
+        <section class="painel-listagem">
+
+            <h2>Empréstimos registrados</h2>
+
+            <div class="tabela-responsiva">
+
+                <table>
+
+                    <thead>
+                        <tr>
+                            <th>ID</th>
+                            <th>Usuário</th>
+                            <th>Item</th>
+                            <th>Data do empréstimo</th>
+                            <th>Devolução prevista</th>
+                            <th>Status</th>
+                            <th>Ações</th>
+                        </tr>
+                    </thead>
+
+                    <tbody id="corpoTabelaEmprestimos">
+                    </tbody>
+
+                </table>
+
+            </div>
+
+            <p
+                id="mensagemEmprestimosVazios"
+                class="mensagem-lista-vazia">
+
+                Nenhum empréstimo registrado.
+
+            </p>
+
+        </section>
+
+    </main>
+
+    <script src="js/emprestimos.js"></script>
+
+</body>
+</html>

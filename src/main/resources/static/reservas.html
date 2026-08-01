@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>LibrariaFB - Reservas</title>
+
+    <link rel="stylesheet" href="css/estilo.css">
+</head>
+
+<body>
+
+    <header class="cabecalho">
+
+        <div>
+            <h1>LibrariaFB</h1>
+            <p>Gerenciamento de reservas</p>
+        </div>
+
+        <a href="index.html" class="botao-sair">
+            Sair
+        </a>
+
+    </header>
+
+    <nav class="menu-principal">
+
+        <a href="dashboard.html">
+            Início
+        </a>
+
+        <a href="itens.html">
+            Itens
+        </a>
+
+        <a href="emprestimos.html">
+            Empréstimos
+        </a>
+
+        <a href="reservas.html" class="ativo">
+            Reservas
+        </a>
+
+    </nav>
+
+    <main class="conteudo-principal">
+
+        <section class="painel-formulario">
+
+            <h2>Registrar reserva</h2>
+
+            <form id="formReserva">
+
+                <div class="grade-formulario">
+
+                    <div class="campo">
+
+                        <label for="nomeUsuarioReserva">
+                            Nome do usuário
+                        </label>
+
+                        <input
+                            type="text"
+                            id="nomeUsuarioReserva"
+                            placeholder="Digite o nome do usuário"
+                        >
+
+                        <small
+                            id="erroNomeUsuarioReserva"
+                            class="mensagem-erro">
+                        </small>
+
+                    </div>
+
+                    <div class="campo">
+
+                        <label for="itemReserva">
+                            Item
+                        </label>
+
+                        <select id="itemReserva">
+
+                            <option value="">
+                                Selecione um item
+                            </option>
+
+                        </select>
+
+                        <small
+                            id="erroItemReserva"
+                            class="mensagem-erro">
+                        </small>
+
+                    </div>
+
+                </div>
+
+                <button
+                    type="submit"
+                    class="botao-principal botao-menor">
+
+                    Registrar reserva
+
+                </button>
+
+                <p
+                    id="mensagemReserva"
+                    class="mensagem-geral">
+                </p>
+
+            </form>
+
+        </section>
+
+        <section class="painel-listagem">
+
+            <h2>Reservas registradas</h2>
+
+            <div class="tabela-responsiva">
+
+                <table>
+
+                    <thead>
+                        <tr>
+                            <th>ID</th>
+                            <th>Usuário</th>
+                            <th>Item</th>
+                            <th>Data da reserva</th>
+                            <th>Data de expiração</th>
+                            <th>Status</th>
+                            <th>Ações</th>
+                        </tr>
+                    </thead>
+
+                    <tbody id="corpoTabelaReservas">
+                    </tbody>
+
+                </table>
+
+            </div>
+
+            <p
+                id="mensagemReservasVazias"
+                class="mensagem-lista-vazia">
+
+                Nenhuma reserva registrada.
+
+            </p>
+
+        </section>
+
+    </main>
+
+    <script src="js/reservas.js"></script>
+
+</body>
+</html>
